@@ -1,0 +1,6 @@
+id=native_aod
+name=Native AOD
+version=v1.0.0
+versionCode=1
+author=notrealekansh
+description=Enables native Always-on Display on compatible AOSP-based ROMs.
